@@ -1,165 +1,163 @@
 [
   {
-    "topic": "Recommendations lack a 'why'",
-    "size": 51,
+    "topic": "New music never sticks (discovery without adoption)",
+    "size": 96,
     "cluster_ids": [
-      4,
-      1,
-      5
+      2,
+      0
     ],
-    "sentiment": "negative",
-    "unmet_need": "A clear bridge explaining why a track fits your existing taste",
-    "segment": "Aspirational explorer",
-    "research_question": "Q2 recommendation frustrations",
+    "sentiment": "mixed",
+    "unmet_need": "Reinforcement that converts a first play into a lasting habit",
+    "segment": "Power digger",
+    "research_question": "Q4 / core: adoption, not one-off plays",
     "keywords": [
       "songs",
-      "app",
-      "song",
-      "playlist",
-      "play",
-      "spotify"
+      "new",
+      "music",
+      "spotify",
+      "want",
+      "discovery"
     ],
     "example_quotes": [
+      "Growing artist!. Thanks for this platform that helps me grow my platform and reach current and new fans! Nspire Walker",
+      "I have ADHD and the firehose of new releases is completely overwhelming. Discovery is way too high-effort to keep up with.",
+      "Power digger here. I want deep cuts and obscure artists below a certain popularity, but the algorithm plays it way too safe.",
       "The killer feature would be adoption tracking. Most discovery never converts into a lasting habit a first play is not a win.",
-      "I open Discover Weekly, save a couple songs, and forget them by next week. High intent, nothing sticks. Story of my Spotify life.",
-      "Grounded 'why this' bridges build trust. Recommendations without a reason feel random and I never act on them.",
-      "the recs never tell me WHY a song was picked. i don't trust a recommendation that comes with no reason",
-      "why do i save 10 songs off release radar and then never listen to them again. nothing ever sticks lol",
-      "The recommendations don't learn from when I skip. I skip the same kind of song ten times and it keeps serving it. Feels like it's not listening to me.",
-      "this app is one of the dreedyest app ever made only for same days you can use this app normaly & then you cant even ply song you want without subscribtion",
-      "AI and Cost out of control. Tell me how the most expensive subscription has the worst suggestions playlist and always plays the same 30 songs. Spotify is a royal ripoff."
+      "My problem is retention not discovery. I find cool new artists constantly, I just never build a lasting habit around any of them.",
+      "I can't see my wrapped even tho I listen to more than 5 artist more than 30 songs and more than 30 seconds each",
+      "Busy parents need zero-effort discovery that respects their time and comes to them instead of making them dig.",
+      "Busy mom, two kids, I want new music that fits my existing taste delivered to me with zero effort. I will not go digging. Bring it to me."
     ],
-    "share": 0.342,
-    "opportunity_score": 51.0,
+    "share": 0.539,
+    "opportunity_score": 57.6,
     "rank": 1
   },
   {
     "topic": "No guided on-ramp into a new genre",
-    "size": 31,
+    "size": 25,
     "cluster_ids": [
-      6,
-      3
+      4
     ],
-    "sentiment": "mixed",
+    "sentiment": "negative",
     "unmet_need": "Staged, goal-based exploration that coaches you into a genre",
-    "segment": "Power digger",
+    "segment": "Overwhelmed casual",
     "research_question": "Q3 listening behaviours users want",
     "keywords": [
-      "want",
-      "ramp",
-      "guided",
-      "weeks",
-      "guided ramp",
-      "jazz"
+      "playlist",
+      "song",
+      "new",
+      "genre",
+      "actually",
+      "spotify"
     ],
     "example_quotes": [
       "I'd love a guided on-ramp to get into classical. Stage it for me week by week instead of one giant intimidating playlist.",
-      "Power digger here. I want deep cuts and obscure artists below a certain popularity, but the algorithm plays it way too safe.",
+      "Why couldnt I play my playlist. Ive always used my playlist but it kept playing other music that I didnt even heard it before",
+      "I just want a control slider comfort versus curiosity instead of a fixed algorithm deciding how adventurous I get.",
+      "Better than apple. Puts me on to new music and I can see more in depth of who worked on the song and the samples.",
+      "New music never sticks for me. I play a recommended song once and forget it it never makes it into my rotation.",
       "trying to get into jazz but i keep bouncing off it. i need a guided on-ramp not a 5 hour playlist someone help",
       "Guided genre missions get into jazz over 3 weeks with a staged on-ramp would be a game changer for beginners.",
-      "Trying to get into classical as a total beginner and Spotify is no help. I need a beginner friendly path, not a firehose of 500 composers.",
-      "Power user here, I want obscure deep cuts and the algorithm refuses to go below a certain popularity threshold. Discovery for nerds is broken.",
-      "I want a way to gradually explore a genre over a few weeks instead of being dumped into it. Like a guided on-ramp into, say, afrobeat or classical.",
-      "I am a serious crate digger and Spotify recommendations are way too surface level. I want deep cuts and obscure artists, not the same popular tracks everyone gets."
+      "I wish there was a way to commit to getting into one new genre and have the app coach me through it week by week with progress I can see."
     ],
-    "share": 0.208,
-    "opportunity_score": 18.6,
+    "share": 0.14,
+    "opportunity_score": 25.0,
     "rank": 2
   },
   {
-    "topic": "Recommendations recycle the familiar (echo chamber)",
-    "size": 30,
-    "cluster_ids": [
-      0
-    ],
-    "sentiment": "mixed",
-    "unmet_need": "Genuinely novel recommendations that expand taste, not reinforce it",
-    "segment": "Time-poor (busy parent)",
-    "research_question": "Q2 recommendation frustrations",
-    "keywords": [
-      "artists",
-      "spotify",
-      "discovery",
-      "new",
-      "discover",
-      "discover weekly"
-    ],
-    "example_quotes": [
-      "10/10 for music discovery and all the biggest hits. The UI is seamless, clean, and packed with every feature I need.",
-      "The algorithm is too cautious. I'd love a slider for how adventurous the recommendations are, from safe to totally out there.",
-      "Same here. The algorithm keeps recommending the same five artists over and over. It feels like an echo chamber, not discovery.",
-      "Discovery is a one shot thing. There's no sense of progress, no goal, no feeling that I'm actually growing my taste over time.",
-      "discover weekly used to find me artists i'd never have found myself. now it's all safe picks i already know. discovery is broken",
-      "My problem is retention not discovery. I find cool new artists constantly, I just never build a lasting habit around any of them.",
-      "spotify discover weekly is just my own playlist read back to me at this point. same artists every single week, total echo chamber",
-      "This is exactly my problem Discover Weekly recycles the familiar. It's an echo chamber of the same five artists I already follow."
-    ],
-    "share": 0.201,
-    "opportunity_score": 18.0,
-    "rank": 3
-  },
-  {
     "topic": "Stuck in a listening loop / same songs on repeat",
-    "size": 15,
+    "size": 24,
     "cluster_ids": [
-      7
+      1
     ],
     "sentiment": "negative",
     "unmet_need": "Gentle nudges that expand the rotation without losing comfort",
-    "segment": "Overwhelmed casual",
+    "segment": "Time-poor (busy parent)",
     "research_question": "Q4 repeat-listening of the same content",
     "keywords": [
-      "comfort",
-      "songs",
-      "want",
       "stuck",
+      "shuffle",
       "repeat",
-      "app"
+      "songs",
+      "loop",
+      "premium"
     ],
     "example_quotes": [
+      "As an aspirational explorer I save tons of new music and forget all of it. Retention and rotation are the real unmet need.",
       "The same 50 songs on repeat problem is so real. I love them but I'm in a loop and the app does nothing to gently expand it.",
       "A comfort-to-curiosity dial is genius. The biggest gap in every recommender is control over how far the recs stretch.",
-      "I just want a control slider comfort versus curiosity instead of a fixed algorithm deciding how adventurous I get.",
+      "3 stars. I dont have premium and get the same annoying adds over and over and over and over and over and over again.",
+      "I really like spotify since on my tv, you can loop songs!i really reccomend spotify, its actually a pretty nice app!",
       "Stuck-in-a-loop is so real. People fall back on the same songs on repeat; the product that breaks that rut wins.",
-      "stuck in a rut listening to the same songs on repeat and the algorithm refuses to break me out of the loop",
-      "give me a dial for how adventurous my recs are. some days i want comfort, some days i want a real stretch",
-      "I used to crate dig for hours. After kids I just loop the same comfort songs. I miss discovering but the effort barrier is too high now.",
-      "Stuck on repeat with the same comfort songs. The app never gently nudges me to expand my rotation."
+      "Honestly I listen to the same 50 songs on repeat. I want new music but I have zero energy to go looking for it after work and kids.",
+      "Pay your artist. You guys are rich. You have plenty of your money to afford to pay to support the art that you claim to love do better"
+    ],
+    "share": 0.135,
+    "opportunity_score": 24.0,
+    "rank": 3
+  },
+  {
+    "topic": "Recommendations lack a 'why'",
+    "size": 18,
+    "cluster_ids": [
+      5
+    ],
+    "sentiment": "negative",
+    "unmet_need": "A clear bridge explaining why a track fits your existing taste",
+    "segment": "Power digger",
+    "research_question": "Q2 recommendation frustrations",
+    "keywords": [
+      "like",
+      "recommendations",
+      "trust",
+      "taste",
+      "safe",
+      "spotify"
+    ],
+    "example_quotes": [
+      "Honestly when a recommendation explains why a track fits my taste, I trust it so much more. The 'why' is everything.",
+      "The algorithm is too cautious. I'd love a slider for how adventurous the recommendations are, from safe to totally out there.",
+      "Discovery is a one shot thing. There's no sense of progress, no goal, no feeling that I'm actually growing my taste over time.",
+      "Spotify. I like how you like but same as I keep getting sometimes like actually something for zero dollars, but I dont like you",
+      "Grounded 'why this' bridges build trust. Recommendations without a reason feel random and I never act on them.",
+      "Recommendations feel random and disconnected from my taste. There's no thread connecting the new song to what I actually listen to.",
+      "the recs never tell me WHY a song was picked. i don't trust a recommendation that comes with no reason",
+      "Recommendations never explain themselves. If it just said why I'd trust it. Without a bridge to my taste it all feels like noise I scroll past."
     ],
     "share": 0.101,
-    "opportunity_score": 15.0,
+    "opportunity_score": 18.0,
     "rank": 4
   },
   {
-    "topic": "New music never sticks (discovery without adoption)",
-    "size": 22,
+    "topic": "Recommendations recycle the familiar (echo chamber)",
+    "size": 15,
     "cluster_ids": [
-      2
+      3
     ],
     "sentiment": "mixed",
-    "unmet_need": "Reinforcement that converts a first play into a lasting habit",
-    "segment": "Time-poor (busy parent)",
-    "research_question": "Q4 / core: adoption, not one-off plays",
+    "unmet_need": "Genuinely novel recommendations that expand taste, not reinforce it",
+    "segment": "Aspirational explorer",
+    "research_question": "Q2 recommendation frustrations",
     "keywords": [
-      "like",
-      "new",
-      "music",
-      "new music",
-      "artist",
-      "want"
+      "artists",
+      "discover",
+      "weekly",
+      "discover weekly",
+      "echo chamber",
+      "echo"
     ],
     "example_quotes": [
-      "I have ADHD and the firehose of new releases is completely overwhelming. Discovery is way too high-effort to keep up with.",
-      "As an aspirational explorer I save tons of new music and forget all of it. Retention and rotation are the real unmet need.",
-      "Honestly when a recommendation explains why a track fits my taste, I trust it so much more. The 'why' is everything.",
-      "New music never sticks for me. I play a recommended song once and forget it it never makes it into my rotation.",
-      "Honestly I listen to the same 50 songs on repeat. I want new music but I have zero energy to go looking for it after work and kids.",
-      "I wish there was a way to commit to getting into one new genre and have the app coach me through it week by week with progress I can see.",
-      "Busy mom, two kids, I want new music that fits my existing taste delivered to me with zero effort. I will not go digging. Bring it to me.",
-      "as a busy parent i have zero time to crate dig. i just want good new music to come to me with no effort"
+      "Same here. The algorithm keeps recommending the same five artists over and over. It feels like an echo chamber, not discovery.",
+      "discover weekly used to find me artists i'd never have found myself. now it's all safe picks i already know. discovery is broken",
+      "I open Discover Weekly, save a couple songs, and forget them by next week. High intent, nothing sticks. Story of my Spotify life.",
+      "spotify discover weekly is just my own playlist read back to me at this point. same artists every single week, total echo chamber",
+      "This is exactly my problem Discover Weekly recycles the familiar. It's an echo chamber of the same five artists I already follow.",
+      "My discover weekly is stale. Every week it's the same vibe and the same handful of artists. I'm bored of it.",
+      "Love this. Spotify's discovery is an echo chamber it reinforces the taste you already have instead of expanding it into new artists.",
+      "Discover Weekly keeps recommending the same five artists every single week. It's an echo chamber and it never feels like real discovery."
     ],
-    "share": 0.148,
-    "opportunity_score": 13.2,
+    "share": 0.084,
+    "opportunity_score": 9.0,
     "rank": 5
   }
 ]
